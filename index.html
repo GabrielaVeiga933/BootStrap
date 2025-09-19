@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feira de Ciências 2025</title>
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-flask"></i> Feira de Ciências
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projetos">Projetos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Feira de Ciências 2025</h1>
+            <p class="mb-0">25 a 27 de Outubro | 9h às 17h | Ginásio da Escola</p>
+        </div>
+    </section>
+
+    <section id="projetos" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Projetos em Destaque</h2>
+                <p class="lead text-muted">Conheça os trabalhos incríveis desenvolvidos pelos nossos alunos</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 project-card">
+                        <div class="card-img-top">
+                            <img src="Captura de tela 2025-09-18 212051.png" alt="Um coração azul que é formado por nuvens de conversa.">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Dialoga</h5>
+                            <p class="card-text">Desenvolvimento de um aplicativo para auxílio ao programa de Escuta Especializada da cidade de Guaramirim/SC</p>
+                            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalDialoga">
+                                Mais detalhes
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 project-card">
+                        <div class="card-img-top">
+                           <div class="card-img-top">
+                            <img src="fuuto.png" alt="Um furão e um ouriço juntos.">
+                            
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Tá na Medida!</h5>
+                            <p class="card-text">Desenvolvimento  de um aplicativo para redução de desperdício de alimentos em escolas da rede pública estadual.</p>
+                            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalMedida">
+                                Mais detalhes
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 project-card">
+                         <div class="card-img-top">
+                            <img src="image-removebg-preview (2).png" alt="Mulher em tons de azul sorrindo.">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Wo Support</h5>
+                            <p class="card-text">Desenvolvimento de um sistema de apoio e conexão para mulheres no mercado de trabalho</p>
+                            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalWo">
+                                Mais detalhes
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Entre em Contato</h2>
+                <p class="lead text-muted">Envie suas dúvidas, sugestões ou agende uma visita</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nome</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg">Enviar Mensagem</button>
+                        </div>
+                    </form>
+                    
+                    <div id="successAlert" class="alert alert-success mt-4 d-none" role="alert">
+                        <i class="bi bi-check-circle-fill"></i> Sua mensagem foi recebida com sucesso! Retornaremos em breve.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">Feira de Ciências 2025 - Escola CEDUP Perfeito Manoel de Aguiar</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modalDialoga" tabindex="-1" aria-labelledby="modalDialogaLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalDialogaLabel">Dialoga</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Equipe:</strong> Daniel Campregher, Gabriela Veiga, Jonathan Kovaleski e Julia de Lima.</p>
+                    <p><strong>Orientadora:</strong> Prof. Karen Carvalho</p>
+                    <p>O aplicativo com inteligência artificial capaz de oferecer suporte emocional, promover um espaço digital seguro para expressão e encaminhar os usuários a serviços especializados, de forma integrada ao programa de Escuta Especializada da Prefeitura Municipal.</p>
+                    <p>O projeto foi ideado a partir da participação da equipe no Desafio dos Dados, promovido pela Fundação Telefônica VIVO no mês de novembro de 2024 onde foi proposto o desenvolvimento de uma solução com foco em saúde mental.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalMedida" tabindex="-1" aria-labelledby="modalMedidaLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalMedidaLabel">Tá na Medida!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Equipe:</strong> José Vitor, João Lucas, Érika Laurinda e Samuel Lampert.</p>
+                    <p><strong>Orientadora:</strong> Prof. Karen Carvalho</p>
+                    <p>O aplicativo foi projetado para auxiliar e orientar cozinheiras sobre a quantia adequada de cada ingrediente, contribuindo para redução do desperdício de alimentos. </p>
+                    <p>O projeto foi ideado a partir da participação da equipe no Desafio dos Dados, promovido pela Fundação Telefônica VIVO no mês de novembro de 2024 onde proposto o desenvolvimento de uma solução com foco em redução de desperdício.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalWo" tabindex="-1" aria-labelledby="modalWoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalWoLabel">Wo Support</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Equipe:</strong> Hanna Nogueira, Cindy Laura, Eduarda Vieira, Julia Vitória, Heloisa Haizer e Maria Júlia.</p>
+                    <p><strong>Orientadora:</strong> Prof. Karen Carvalho</p>
+                    <p>Aplicativo usado para conectar mulheres a vagas de emprego, cursos de capacitação e empresas. A plataforma oferece recursos como mentoria, networking e informações sobre oportunidades no mercado de trabalho.</p>
+                    <p>O projeto foi iniciado a partir da vontade de transformar o mercado de trabalho em um espaço mais justo e inclusivo para as mulheres. A equipe realizou pesquisas extensivas sobre os desafios enfrentados por mulheres no ambiente profissional e desenvolveu soluções tecnológicas para abordar essas questões.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            document.getElementById('successAlert').classList.remove('d-none');
+            document.getElementById('successAlert').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

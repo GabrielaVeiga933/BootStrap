@@ -1,0 +1,19 @@
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 7rem 0;
+            color: white;
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        .project-card {
+            transition: transform 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        } 
